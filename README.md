@@ -18,7 +18,7 @@ Penumbra is an alternative WebUI for [qBittorrent](https://www.qbittorrent.org/)
 - 📱 **Mobile:** phones automatically get a **dedicated touch-first app** with cards, gestures, bottom sheets
   and a bottom navigation bar. It can be **installed to the home screen** and works like a regular app (PWA).
 - 🌐 **Language:** both interfaces follow the language set in qBittorrent. The desktop UI uses qBittorrent's
-  official translations; the mobile UI is available in English and Spanish (other languages fall back to English).
+  official translations; the mobile UI is available in English, Spanish and Chinese (other languages fall back to English).
   Translations are welcome in [`overlay/public/m/i18n.js`](overlay/public/m/i18n.js).
 - 🪶 **No dependencies:** plain HTML, CSS and JavaScript, using the same API as the official WebUI.
 
